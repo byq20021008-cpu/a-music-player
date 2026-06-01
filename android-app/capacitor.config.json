@@ -1,0 +1,12 @@
+﻿{
+    "appId":  "com.amusic.player",
+    "webDir":  "../public",
+    "appName":  "A音乐播放器",
+    "server":  {
+                   "androidScheme":  "https",
+                   "cleartext":  true
+               },
+    "android":  {
+                    "allowMixedContent":  true
+                }
+}
